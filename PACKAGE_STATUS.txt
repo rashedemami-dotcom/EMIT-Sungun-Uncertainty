@@ -1,3 +1,4 @@
-GitHub: CANDIDATE_REVIEW_REQUIRED
-Verified code and summary entries: 16 / 16
-Public release not approved; full end-to-end reproduction not established.
+GitHub: PRIVATE_CANDIDATE_REVIEW_REQUIRED
+Python source: 31 / 31 static syntax and archived-source SHA256 checks passed
+Numerical summaries: 5 / 5 unchanged and hash verified
+Public release not approved; full end-to-end reproduction not established. No scientific rerun.

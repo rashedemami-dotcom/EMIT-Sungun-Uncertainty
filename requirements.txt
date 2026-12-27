@@ -5,3 +5,7 @@ scikit-learn
 rasterio
 pyproj
 matplotlib
+affine
+cvxpy
+clarabel
+Pillow
