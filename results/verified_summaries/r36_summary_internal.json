@@ -1,0 +1,113 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "train": 13648,
+      "eligible": 13335,
+      "test": 3457,
+      "pool": 3486,
+      "pc_var": 0.9987432871028918,
+      "minimum_guard": 3.0
+    },
+    {
+      "fold": 1,
+      "train": 13017,
+      "eligible": 12722,
+      "test": 3922,
+      "pool": 3143,
+      "pc_var": 0.9987029370649252,
+      "minimum_guard": 3.0
+    },
+    {
+      "fold": 2,
+      "train": 13121,
+      "eligible": 12819,
+      "test": 3883,
+      "pool": 3277,
+      "pc_var": 0.9987180414664402,
+      "minimum_guard": 3.0
+    },
+    {
+      "fold": 3,
+      "train": 13567,
+      "eligible": 13265,
+      "test": 3556,
+      "pool": 3479,
+      "pc_var": 0.9987407848355304,
+      "minimum_guard": 3.0
+    },
+    {
+      "fold": 4,
+      "train": 13196,
+      "eligible": 12932,
+      "test": 3894,
+      "pool": 3208,
+      "pc_var": 0.9985368671262247,
+      "minimum_guard": 3.0
+    }
+  ],
+  "diagnostics": [
+    {
+      "label": "L2B_calcite_associated",
+      "n": 3574,
+      "nearest_calcite_pct": 0.30777839955232233,
+      "median_calcite_sam": 14.935190097894214,
+      "median_depth": 0.036437662602744336,
+      "median_center_nm": 2330.1279296875,
+      "median_local_similarity": 0.9199470271223829,
+      "old_zero_pct": 98.37716843872411,
+      "new_zero_pct": 96.44655847789592
+    },
+    {
+      "label": "L2B_ID215_Calcite_WS272",
+      "n": 1079,
+      "nearest_calcite_pct": 0.09267840593141798,
+      "median_calcite_sam": 15.18726790369679,
+      "median_depth": 0.047415570942149876,
+      "median_center_nm": 2315.3330078125,
+      "median_local_similarity": 0.9694515980439943,
+      "old_zero_pct": 98.9805375347544,
+      "new_zero_pct": 97.4050046339203
+    },
+    {
+      "label": "L2B_other_detected",
+      "n": 8832,
+      "nearest_calcite_pct": 0.5095108695652174,
+      "median_calcite_sam": 16.0125872275181,
+      "median_depth": 0.043409803387902235,
+      "median_center_nm": 2307.93505859375,
+      "median_local_similarity": 0.933489384681625,
+      "old_zero_pct": 98.29030797101449,
+      "new_zero_pct": 96.6711956521739
+    }
+  ],
+  "scene_angles": [
+    1.9167199268365662,
+    2.3123680390834407,
+    2.686452091382863,
+    3.0138997905811227,
+    3.2435067754561393
+  ],
+  "library_angles": [
+    6.570315493400239,
+    7.8156285744583816,
+    9.009705613818216,
+    11.2091179254338,
+    12.674403775757288
+  ],
+  "scene_full_angles": [
+    2.0222436287830368,
+    2.4389377524481435,
+    2.8258732994374665,
+    3.163827161556623,
+    3.4000280098588527
+  ],
+  "library_full_angles": [
+    6.967903262957163,
+    8.139011108044368,
+    9.2942928525878,
+    11.584526627052012,
+    13.03218142363297
+  ],
+  "wins": 0.9866930312099188
+}

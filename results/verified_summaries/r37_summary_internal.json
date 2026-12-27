@@ -1,0 +1,685 @@
+{
+  "model_summary": [
+    {
+      "model": "A33_Library",
+      "N": 18712,
+      "count_refs": 33,
+      "mean_rmse": 0.011088275190195892,
+      "median_rmse": 0.009414763985388382,
+      "p95_rmse": 0.022743698404949466,
+      "median_sam": 3.4953543703989496,
+      "p95_sam": 7.4628114183923815,
+      "coverage": 0.899903805044891,
+      "mean_brightness": 0.5531152586320381,
+      "median_active_coeff": 4.0,
+      "common_mean_rmse": 0.011409430043718204,
+      "common_median_sam": 3.3354235686127907,
+      "mean_scene_fraction_common": 0.0,
+      "mean_proxy_unassigned_fraction_common": 0.0,
+      "max_kkt": 1.1368683772161603e-13,
+      "paired_win_vs_A": 0.0,
+      "tv_coeff_median": 0.019353124080694874,
+      "tv_coeff_p95": 0.12253820994180625,
+      "tv_group_median": 0.014524623840940627,
+      "tv_group_p95": 0.0920982410788128,
+      "perturbed_rmse_sd_median": 0.0007406740634534304
+    },
+    {
+      "model": "B33_Scene",
+      "N": 18712,
+      "count_refs": 33,
+      "mean_rmse": 0.0043310798680024085,
+      "median_rmse": 0.0016046273188225948,
+      "p95_rmse": 0.017640338997798224,
+      "median_sam": 0.6228307184367745,
+      "p95_sam": 3.1800608952927316,
+      "coverage": 0.9980761008978196,
+      "mean_brightness": 0.9263549993030094,
+      "median_active_coeff": 6.0,
+      "common_mean_rmse": 0.004635654577205828,
+      "common_median_sam": 0.6024362795795121,
+      "mean_scene_fraction_common": 1.0,
+      "mean_proxy_unassigned_fraction_common": 0.5633407816689785,
+      "max_kkt": 3.4769043939526095e-09,
+      "paired_win_vs_A": 0.9336254809747755,
+      "tv_coeff_median": 0.27845432148257443,
+      "tv_coeff_p95": 0.6996842473844873,
+      "tv_group_median": 2.220446049250313e-16,
+      "tv_group_p95": 0.2604819392543972,
+      "perturbed_rmse_sd_median": 0.0007317025840740542
+    },
+    {
+      "model": "C33_Hybrid",
+      "N": 18712,
+      "count_refs": 33,
+      "mean_rmse": 0.0028495059528562392,
+      "median_rmse": 0.0019753439180408925,
+      "p95_rmse": 0.0076776969112762284,
+      "median_sam": 0.7725136901610944,
+      "p95_sam": 2.0526256291669056,
+      "coverage": 0.99748824283882,
+      "mean_brightness": 0.8733235324891623,
+      "median_active_coeff": 7.0,
+      "common_mean_rmse": 0.002935640204641039,
+      "common_median_sam": 0.7369908283112687,
+      "mean_scene_fraction_common": 0.8784533463500465,
+      "mean_proxy_unassigned_fraction_common": 0.6139203036914834,
+      "max_kkt": 4.263256414560601e-14,
+      "paired_win_vs_A": 0.9990380504489098,
+      "tv_coeff_median": 0.1783796646348264,
+      "tv_coeff_p95": 0.4993867158953748,
+      "tv_group_median": 0.06318456965716539,
+      "tv_group_p95": 0.2861961193014818,
+      "perturbed_rmse_sd_median": 0.0007470975244172055
+    },
+    {
+      "model": "A20_Family_Control",
+      "N": 18712,
+      "count_refs": 20,
+      "mean_rmse": 0.011233810826877072,
+      "median_rmse": 0.00960649395971155,
+      "p95_rmse": 0.022845868564354457,
+      "median_sam": 3.538658667961217,
+      "p95_sam": 7.465583199052311,
+      "coverage": 0.8976592560923472,
+      "mean_brightness": 0.5505806198503933,
+      "median_active_coeff": 4.0,
+      "common_mean_rmse": 0.011570437050025879,
+      "common_median_sam": 3.3825518202498763,
+      "mean_scene_fraction_common": 0.0,
+      "mean_proxy_unassigned_fraction_common": 0.0,
+      "max_kkt": 1.1368683772161603e-13,
+      "paired_win_vs_A": 0.0
+    },
+    {
+      "model": "C66_Union_Control",
+      "N": 18712,
+      "count_refs": 66,
+      "mean_rmse": 0.00206013093558654,
+      "median_rmse": 0.001371324258862102,
+      "p95_rmse": 0.005832482053496191,
+      "median_sam": 0.5112111844341071,
+      "p95_sam": 1.51904062733081,
+      "coverage": 0.9979157759726379,
+      "mean_brightness": 0.9328727958765471,
+      "median_active_coeff": 9.0,
+      "common_mean_rmse": 0.0021179387480223582,
+      "common_median_sam": 0.49284078247877317,
+      "mean_scene_fraction_common": 0.9257573558233281,
+      "mean_proxy_unassigned_fraction_common": 0.5717473748704792,
+      "max_kkt": 4.218950041184671e-09,
+      "paired_win_vs_A": 1.0
+    }
+  ],
+  "fold_rows": [
+    {
+      "fold": 0,
+      "model": "A33_Library",
+      "n": 3457,
+      "median_rmse": 0.009334880493825921,
+      "mean_rmse": 0.01032451511897739,
+      "median_sam": 3.5461419878686935,
+      "coverage": 0.9045415099797512,
+      "kkt_max": 9.237055564881302e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 0,
+      "model": "B33_Scene",
+      "n": 3457,
+      "median_rmse": 0.0014954304607727707,
+      "mean_rmse": 0.003600369102847772,
+      "median_sam": 0.6089565295394197,
+      "coverage": 0.9973965866358114,
+      "kkt_max": 3.907985046680551e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 0,
+      "model": "C33_Hybrid",
+      "n": 3457,
+      "median_rmse": 0.0019763704294895063,
+      "mean_rmse": 0.0028512430382781344,
+      "median_sam": 0.8351911954945291,
+      "coverage": 0.9971073184842348,
+      "kkt_max": 3.552713678800501e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 0,
+      "model": "A20_Family_Control",
+      "n": 3457,
+      "median_rmse": 0.009474848534995663,
+      "mean_rmse": 0.010448788655927967,
+      "median_sam": 3.5802739740934015,
+      "coverage": 0.9042522418281748,
+      "kkt_max": 9.947598300641403e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 0,
+      "model": "C66_Union_Control",
+      "n": 3457,
+      "median_rmse": 0.001322893664486624,
+      "mean_rmse": 0.0019642906512838424,
+      "median_sam": 0.5207361155173178,
+      "coverage": 0.9971073184842348,
+      "kkt_max": 2.4868995751603507e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 1,
+      "model": "A33_Library",
+      "n": 3922,
+      "median_rmse": 0.00959530568895712,
+      "mean_rmse": 0.010988390379112555,
+      "median_sam": 3.345989271466485,
+      "coverage": 0.9145843957164712,
+      "kkt_max": 1.1368683772161603e-13,
+      "fallbacks": 0
+    },
+    {
+      "fold": 1,
+      "model": "B33_Scene",
+      "n": 3922,
+      "median_rmse": 0.001957397349799633,
+      "mean_rmse": 0.008296689873504015,
+      "median_sam": 0.7235075651560622,
+      "coverage": 1.0,
+      "kkt_max": 2.842170943040401e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 1,
+      "model": "C33_Hybrid",
+      "n": 3922,
+      "median_rmse": 0.0020385617742833878,
+      "mean_rmse": 0.002939872307359937,
+      "median_sam": 0.7514815599188415,
+      "coverage": 1.0,
+      "kkt_max": 3.552713678800501e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 1,
+      "model": "A20_Family_Control",
+      "n": 3922,
+      "median_rmse": 0.009794636686028865,
+      "mean_rmse": 0.011146774330322323,
+      "median_sam": 3.387824164677026,
+      "coverage": 0.9140744518103009,
+      "kkt_max": 1.1368683772161603e-13,
+      "fallbacks": 0
+    },
+    {
+      "fold": 1,
+      "model": "C66_Union_Control",
+      "n": 3922,
+      "median_rmse": 0.0015244474687621649,
+      "mean_rmse": 0.002241964353229885,
+      "median_sam": 0.5383167061379358,
+      "coverage": 1.0,
+      "kkt_max": 4.218950041184671e-09,
+      "fallbacks": 0
+    },
+    {
+      "fold": 2,
+      "model": "A33_Library",
+      "n": 3883,
+      "median_rmse": 0.009394655564670833,
+      "mean_rmse": 0.012038613842533557,
+      "median_sam": 3.434633737016484,
+      "coverage": 0.9139840329642029,
+      "kkt_max": 9.947598300641403e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 2,
+      "model": "B33_Scene",
+      "n": 3883,
+      "median_rmse": 0.0016670460236718205,
+      "mean_rmse": 0.0029686876699024055,
+      "median_sam": 0.6131437630097799,
+      "coverage": 1.0,
+      "kkt_max": 3.4769043939526095e-09,
+      "fallbacks": 0
+    },
+    {
+      "fold": 2,
+      "model": "C33_Hybrid",
+      "n": 3883,
+      "median_rmse": 0.002106062876184296,
+      "mean_rmse": 0.003264944116235714,
+      "median_sam": 0.785111091563464,
+      "coverage": 1.0,
+      "kkt_max": 2.842170943040401e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 2,
+      "model": "A20_Family_Control",
+      "n": 3883,
+      "median_rmse": 0.009623318671528961,
+      "mean_rmse": 0.012199326622287577,
+      "median_sam": 3.4741660635041214,
+      "coverage": 0.9083183105845996,
+      "kkt_max": 8.526512829121202e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 2,
+      "model": "C66_Union_Control",
+      "n": 3883,
+      "median_rmse": 0.0013976188224485125,
+      "mean_rmse": 0.0023028404445227563,
+      "median_sam": 0.50520700548337,
+      "coverage": 1.0,
+      "kkt_max": 4.973799150320701e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 3,
+      "model": "A33_Library",
+      "n": 3556,
+      "median_rmse": 0.010052069301902352,
+      "mean_rmse": 0.011461131480650033,
+      "median_sam": 3.528435960019823,
+      "coverage": 0.9147919010123734,
+      "kkt_max": 9.947598300641403e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 3,
+      "model": "B33_Scene",
+      "n": 3556,
+      "median_rmse": 0.0017058229459456932,
+      "mean_rmse": 0.003775744942724668,
+      "median_sam": 0.6161037162177874,
+      "coverage": 0.9946569178852643,
+      "kkt_max": 2.6645352591003757e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 3,
+      "model": "C33_Hybrid",
+      "n": 3556,
+      "median_rmse": 0.0017284998442629162,
+      "mean_rmse": 0.0024952191561611373,
+      "median_sam": 0.6472625721353601,
+      "coverage": 0.9940944881889764,
+      "kkt_max": 4.263256414560601e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 3,
+      "model": "A20_Family_Control",
+      "n": 3556,
+      "median_rmse": 0.010346661103964316,
+      "mean_rmse": 0.011610707297916899,
+      "median_sam": 3.568638377888686,
+      "coverage": 0.9114173228346457,
+      "kkt_max": 9.237055564881302e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 3,
+      "model": "C66_Union_Control",
+      "n": 3556,
+      "median_rmse": 0.0014635560184723456,
+      "mean_rmse": 0.0020995465649090226,
+      "median_sam": 0.49806400058732947,
+      "coverage": 0.9940944881889764,
+      "kkt_max": 3.552713678800501e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 4,
+      "model": "A33_Library",
+      "n": 3894,
+      "median_rmse": 0.00877294564903011,
+      "mean_rmse": 0.01057877977144631,
+      "median_sam": 3.580021187584639,
+      "coverage": 0.8533641499743194,
+      "kkt_max": 9.947598300641403e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 4,
+      "model": "B33_Scene",
+      "n": 3894,
+      "median_rmse": 0.0012743107474602411,
+      "mean_rmse": 0.0028513378477333377,
+      "median_sam": 0.560446000927021,
+      "coverage": 0.9979455572675912,
+      "kkt_max": 3.730349362740526e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 4,
+      "model": "C33_Hybrid",
+      "n": 3894,
+      "median_rmse": 0.0020134221544582673,
+      "mean_rmse": 0.002666217692450048,
+      "median_sam": 0.8400489886376519,
+      "coverage": 0.9958911145351823,
+      "kkt_max": 3.197442310920451e-14,
+      "fallbacks": 0
+    },
+    {
+      "fold": 4,
+      "model": "A20_Family_Control",
+      "n": 3894,
+      "median_rmse": 0.008949253031557903,
+      "mean_rmse": 0.010711426928536593,
+      "median_sam": 3.6182404002624704,
+      "coverage": 0.8520801232665639,
+      "kkt_max": 1.1368683772161603e-13,
+      "fallbacks": 0
+    },
+    {
+      "fold": 4,
+      "model": "C66_Union_Control",
+      "n": 3894,
+      "median_rmse": 0.001165593235267373,
+      "mean_rmse": 0.0016840565128251517,
+      "median_sam": 0.49256862271768287,
+      "coverage": 0.9979455572675912,
+      "kkt_max": 4.263256414560601e-14,
+      "fallbacks": 0
+    }
+  ],
+  "common": 16839,
+  "auc": [
+    {
+      "group": "Kaolinite",
+      "positive": 1965,
+      "negative": 10621,
+      "A33_Library": 0.8311680757287941,
+      "A33_Library_zero_positive_pct": 23.002544529262085,
+      "B33_Scene": null,
+      "C33_Hybrid": 0.7322992784231537,
+      "C33_with_strict_proxy": 0.8062577068379341,
+      "C33_Hybrid_zero_positive_pct": 41.06870229007634,
+      "A20_Family_Control": 0.8383529868930749,
+      "C66_Union_Control": 0.6782701130052732
+    },
+    {
+      "group": "Muscovite_Illite",
+      "positive": 4608,
+      "negative": 7964,
+      "A33_Library": 0.9046085804087142,
+      "A33_Library_zero_positive_pct": 10.460069444444445,
+      "B33_Scene": 0.8132039190462986,
+      "C33_Hybrid": 0.705726387232128,
+      "C33_with_strict_proxy": 0.818235417669443,
+      "C33_Hybrid_zero_positive_pct": 52.77777777777778,
+      "A20_Family_Control": 0.8725424893792901,
+      "C66_Union_Control": 0.7104732254345946
+    },
+    {
+      "group": "Chlorite",
+      "positive": 32,
+      "negative": 12554,
+      "A33_Library": 0.6697740759917158,
+      "A33_Library_zero_positive_pct": 15.625,
+      "B33_Scene": null,
+      "C33_Hybrid": 0.5044657081408317,
+      "C33_with_strict_proxy": 0.5044657081408317,
+      "C33_Hybrid_zero_positive_pct": 53.125,
+      "A20_Family_Control": 0.633134857415963,
+      "C66_Union_Control": 0.5791231878285805
+    },
+    {
+      "group": "Calcite",
+      "positive": 3603,
+      "negative": 8983,
+      "A33_Library": 0.49421649410925106,
+      "A33_Library_zero_positive_pct": 99.3893977241188,
+      "B33_Scene": null,
+      "C33_Hybrid": 0.4945343301030976,
+      "C33_with_strict_proxy": 0.4945343301030976,
+      "C33_Hybrid_zero_positive_pct": 98.91756869275603,
+      "A20_Family_Control": 0.48958857710970943,
+      "C66_Union_Control": 0.49896643825545334
+    },
+    {
+      "group": "Iron_Oxides",
+      "positive": 4148,
+      "negative": 1356,
+      "A33_Library": 0.6534826465041261,
+      "A33_Library_zero_positive_pct": 3.7608486017357765,
+      "B33_Scene": 0.5663025220243328,
+      "C33_Hybrid": 0.6784745216090207,
+      "C33_with_strict_proxy": 0.6712738555454097,
+      "C33_Hybrid_zero_positive_pct": 11.788813886210221,
+      "A20_Family_Control": 0.6464276774107293,
+      "C66_Union_Control": 0.6398598464483718
+    }
+  ],
+  "proxy_presence": {
+    "A33_Library": [
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ]
+    ],
+    "B33_Scene": [
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Muscovite_Illite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ]
+    ],
+    "C33_Hybrid": [
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ]
+    ],
+    "A20_Family_Control": [
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ]
+    ],
+    "C66_Union_Control": [
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ],
+      [
+        "Kaolinite",
+        "Muscovite_Illite",
+        "Chlorite",
+        "Calcite",
+        "Iron_Oxides",
+        "Soil_Rock",
+        "Vegetation"
+      ]
+    ]
+  }
+}

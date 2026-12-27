@@ -1,0 +1,921 @@
+{
+  "solar": {
+    "zenith_deg_minmax": 57.17965847984143,
+    "zenith_max": 57.30589692366714,
+    "azimuth_deg_min": 131.4666748800023,
+    "azimuth_deg_max": 131.62082293758306,
+    "grid_convergence_median_deg": 1.062215978268938,
+    "time_utc": "2024-10-08T06:03:39+00:00"
+  },
+  "terrain": [
+    {
+      "dem": "Mapzen30",
+      "elev_q": [
+        1385.7676268186287,
+        1655.2817526742406,
+        1990.0440369693054,
+        2225.829712671437,
+        2345.5815165193244,
+        2459.205093635975,
+        2621.016948599643
+      ],
+      "slope_q": [
+        0.23902391592835534,
+        7.715632541741625,
+        14.417559306084632,
+        20.56985368052353,
+        28.016341441964293,
+        34.79994391732127,
+        47.73686499634321
+      ],
+      "inc_q": [
+        -0.09734942842396055,
+        0.13090595422811632,
+        0.3246704928251099,
+        0.5309741836700657,
+        0.7011295968576814,
+        0.8534154326661122,
+        0.9528488029014541
+      ],
+      "shadow_pct": 0.1496365968362548,
+      "low_pct": 11.067764001710133,
+      "steep30_pct": 18.77939290294998,
+      "duplicated_inc_sd_p95": 0.06609906576597939,
+      "rho_inc_R19_brightness": 0.7463724078530988,
+      "rho_inc_R19_rmse": 0.555240703477544,
+      "rho_slope_R19_rmse": 0.026457862427301658,
+      "rho_inc_reflectance": 0.7766745575798537,
+      "rho_inc_R19_brightness_common": 0.6897596987552378,
+      "rho_inc_R19_rmse_common": 0.4763529869705045,
+      "rho_inc_group": {
+        "Kaolinite": 0.06530039223114996,
+        "Muscovite_Illite": 0.15408162085309005,
+        "Chlorite": 0.13196617254500537,
+        "Calcite": 0.08816774945744175,
+        "Iron_Oxides": 0.031195510867761372,
+        "Soil_Rock": -0.04853096755364042,
+        "Vegetation": -0.16035127102859204
+      },
+      "quartile_rows": [
+        {
+          "q": 1,
+          "count": 4678,
+          "common": 2904,
+          "median_inc": 0.21375893864546303,
+          "median_brightness": 0.24448668211698532,
+          "median_rmse": 0.006359450984746218,
+          "median_reflectance": 0.07561280026402528
+        },
+        {
+          "q": 2,
+          "count": 4678,
+          "common": 4500,
+          "median_inc": 0.4265500759954475,
+          "median_brightness": 0.4805101752281189,
+          "median_rmse": 0.009679357055574656,
+          "median_reflectance": 0.13912315067230543
+        },
+        {
+          "q": 3,
+          "count": 4678,
+          "common": 4577,
+          "median_inc": 0.6264427672603498,
+          "median_brightness": 0.6866519153118134,
+          "median_rmse": 0.0125168077647686,
+          "median_reflectance": 0.1980342896499825
+        },
+        {
+          "q": 4,
+          "count": 4678,
+          "common": 4638,
+          "median_inc": 0.783742001799401,
+          "median_brightness": 0.7735357582569122,
+          "median_rmse": 0.014927757438272238,
+          "median_reflectance": 0.2251948225644047
+        }
+      ]
+    },
+    {
+      "dem": "Copernicus90",
+      "elev_q": [
+        1385.2441409953772,
+        1656.4430737631797,
+        1991.7019449404693,
+        2226.7027728950748,
+        2345.887073121119,
+        2458.1215247633595,
+        2616.8272938834552
+      ],
+      "slope_q": [
+        0.0,
+        6.7669841018244865,
+        13.72650048427564,
+        19.5227849011208,
+        26.662654161785575,
+        34.11374588883936,
+        43.710722897442636
+      ],
+      "inc_q": [
+        -0.07130151707493487,
+        0.14666805284014214,
+        0.3392753084664498,
+        0.5329804349953255,
+        0.694792138194014,
+        0.8432170127662735,
+        0.9424396225004636
+      ],
+      "shadow_pct": 0.06947413424540402,
+      "low_pct": 9.528644719965797,
+      "steep30_pct": 15.850790936297562,
+      "duplicated_inc_sd_p95": 0.059606149157160525,
+      "rho_inc_R19_brightness": 0.7767376406010851,
+      "rho_inc_R19_rmse": 0.5762532603978094,
+      "rho_slope_R19_rmse": 0.038039802050447914,
+      "rho_inc_reflectance": 0.8131417313908795,
+      "rho_inc_R19_brightness_common": 0.7214590490064428,
+      "rho_inc_R19_rmse_common": 0.49814784888393393,
+      "rho_inc_group": {
+        "Kaolinite": 0.06875226613869882,
+        "Muscovite_Illite": 0.16083194646624746,
+        "Chlorite": 0.13626437277924086,
+        "Calcite": 0.08229845284267934,
+        "Iron_Oxides": 0.025475902466674034,
+        "Soil_Rock": -0.041150701790182626,
+        "Vegetation": -0.16551490941333127
+      },
+      "quartile_rows": [
+        {
+          "q": 1,
+          "count": 4678,
+          "common": 2911,
+          "median_inc": 0.23066345195040183,
+          "median_brightness": 0.24473616480827332,
+          "median_rmse": 0.006407519336789846,
+          "median_reflectance": 0.07506611342767194
+        },
+        {
+          "q": 2,
+          "count": 4678,
+          "common": 4489,
+          "median_inc": 0.4371574425191073,
+          "median_brightness": 0.4844740629196167,
+          "median_rmse": 0.009561841376125813,
+          "median_reflectance": 0.1424370086736622
+        },
+        {
+          "q": 3,
+          "count": 4678,
+          "common": 4557,
+          "median_inc": 0.6192021130940115,
+          "median_brightness": 0.677191436290741,
+          "median_rmse": 0.012480313889682293,
+          "median_reflectance": 0.19769775941817752
+        },
+        {
+          "q": 4,
+          "count": 4678,
+          "common": 4662,
+          "median_inc": 0.7708370164908566,
+          "median_brightness": 0.7795264422893524,
+          "median_rmse": 0.015002799686044455,
+          "median_reflectance": 0.22650775255826902
+        }
+      ]
+    }
+  ],
+  "inter_dem": {
+    "rho_inc": 0.9680671802930393,
+    "abs_inc_diff_q": [
+      5.648136930935799e-07,
+      0.0015696785283400127,
+      0.007933096770434911,
+      0.017691460778379728,
+      0.03344840044505602,
+      0.1000035772738449,
+      0.6278431748926643
+    ],
+    "rho_slope": 0.9169689220416471,
+    "both_eligible": 16452
+  },
+  "correction_protocol": "five spatial folds, train-only with Chebyshev guard >2 native pixels; cosi >=0.20; positive slope, intercept >=0, R2 >=0.02; invalid bands identity; factors limited to [0.5,2]; same fixed USGS 33 spectra; raw-space reconstruction errors for paired comparison; no L2B labels during fitting",
+  "fit_rows": [
+    {
+      "model": "Mapzen30_broadband",
+      "fold": 0,
+      "ntrain": 12083,
+      "ntest": 3117,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.19082393660424654,
+      "r2_median": 0.5125002976482778,
+      "r2_max": 0.5125002976482778,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.6399768993871767,
+      "factor_max": 1.8729291693646366,
+      "clipped_pct": 0.0,
+      "fallbacks": 0,
+      "kkt_max": 7.105427357601002e-14
+    },
+    {
+      "model": "Mapzen30_broadband",
+      "fold": 1,
+      "ntrain": 11479,
+      "ntest": 3531,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.16422089699261455,
+      "r2_median": 0.5429839843471549,
+      "r2_max": 0.5429839843471549,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.6418885246260619,
+      "factor_max": 1.9371465160197412,
+      "clipped_pct": 0.0,
+      "fallbacks": 0,
+      "kkt_max": 1.1368683772161603e-13
+    },
+    {
+      "model": "Mapzen30_broadband",
+      "fold": 2,
+      "ntrain": 11574,
+      "ntest": 3483,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.1448143933549883,
+      "r2_median": 0.5686830068556227,
+      "r2_max": 0.5686830068556227,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.6283999276924305,
+      "factor_max": 1.9882165818600839,
+      "clipped_pct": 0.0,
+      "fallbacks": 0,
+      "kkt_max": 1.2789769243681803e-13
+    },
+    {
+      "model": "Mapzen30_broadband",
+      "fold": 3,
+      "ntrain": 12062,
+      "ntest": 3138,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.14590765916417373,
+      "r2_median": 0.5520016755022173,
+      "r2_max": 0.5520016755022173,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.6397494553666467,
+      "factor_max": 1.9848815053688882,
+      "clipped_pct": 0.0,
+      "fallbacks": 0,
+      "kkt_max": 1.1368683772161603e-13
+    },
+    {
+      "model": "Mapzen30_broadband",
+      "fold": 4,
+      "ntrain": 11810,
+      "ntest": 3372,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.18374498251617147,
+      "r2_median": 0.5262000240205547,
+      "r2_max": 0.5262000240205547,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.6451228637378692,
+      "factor_max": 1.8869376256594472,
+      "clipped_pct": 0.0,
+      "fallbacks": 0,
+      "kkt_max": 8.526512829121202e-14
+    },
+    {
+      "model": "Mapzen30_bandwise",
+      "fold": 0,
+      "ntrain": 12083,
+      "ntest": 3117,
+      "valid_bands": 244,
+      "total_regressions": 248,
+      "usable_C_median": 0.17232519766989768,
+      "r2_median": 0.44230382042203686,
+      "r2_max": 0.5506575984145181,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5786980299617515,
+      "factor_max": 2.0,
+      "clipped_pct": 0.279425005433264,
+      "fallbacks": 0,
+      "kkt_max": 7.105427357601002e-14
+    },
+    {
+      "model": "Mapzen30_bandwise",
+      "fold": 1,
+      "ntrain": 11479,
+      "ntest": 3531,
+      "valid_bands": 242,
+      "total_regressions": 248,
+      "usable_C_median": 0.13650279675957971,
+      "r2_median": 0.46555624756293035,
+      "r2_max": 0.5566607617125742,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5880555533396064,
+      "factor_max": 2.0,
+      "clipped_pct": 0.8638921625053673,
+      "fallbacks": 0,
+      "kkt_max": 1.2789769243681803e-13
+    },
+    {
+      "model": "Mapzen30_bandwise",
+      "fold": 2,
+      "ntrain": 11574,
+      "ntest": 3483,
+      "valid_bands": 242,
+      "total_regressions": 248,
+      "usable_C_median": 0.12054915181211756,
+      "r2_median": 0.5086418919560516,
+      "r2_max": 0.6073799832107812,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5748002356826427,
+      "factor_max": 2.0,
+      "clipped_pct": 1.494007761199559,
+      "fallbacks": 0,
+      "kkt_max": 1.4210854715202004e-13
+    },
+    {
+      "model": "Mapzen30_bandwise",
+      "fold": 3,
+      "ntrain": 12062,
+      "ntest": 3138,
+      "valid_bands": 242,
+      "total_regressions": 248,
+      "usable_C_median": 0.11761274819307042,
+      "r2_median": 0.486113105034062,
+      "r2_max": 0.5782884585608362,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5913209109246683,
+      "factor_max": 2.0,
+      "clipped_pct": 1.6181716318180883,
+      "fallbacks": 0,
+      "kkt_max": 1.2789769243681803e-13
+    },
+    {
+      "model": "Mapzen30_bandwise",
+      "fold": 4,
+      "ntrain": 11810,
+      "ntest": 3372,
+      "valid_bands": 245,
+      "total_regressions": 248,
+      "usable_C_median": 0.16970490662056226,
+      "r2_median": 0.4652452913065241,
+      "r2_max": 0.568367520741004,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5927424829857431,
+      "factor_max": 2.0,
+      "clipped_pct": 0.3519257260934451,
+      "fallbacks": 0,
+      "kkt_max": 8.526512829121202e-14
+    },
+    {
+      "model": "Copernicus90_broadband",
+      "fold": 0,
+      "ntrain": 12333,
+      "ntest": 3143,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.14608520662650118,
+      "r2_median": 0.5458822548095188,
+      "r2_max": 0.5458822548095188,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.631375397989871,
+      "factor_max": 1.9803420963900065,
+      "clipped_pct": 0.0,
+      "fallbacks": 0,
+      "kkt_max": 7.105427357601002e-14
+    },
+    {
+      "model": "Copernicus90_broadband",
+      "fold": 1,
+      "ntrain": 11706,
+      "ntest": 3575,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.1272447725080877,
+      "r2_median": 0.5674009114364323,
+      "r2_max": 0.5674009114364323,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.626062800912021,
+      "factor_max": 2.0,
+      "clipped_pct": 0.7832167832167832,
+      "fallbacks": 0,
+      "kkt_max": 8.526512829121202e-14
+    },
+    {
+      "model": "Copernicus90_broadband",
+      "fold": 2,
+      "ntrain": 11689,
+      "ntest": 3638,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.12286960986873642,
+      "r2_median": 0.5878680921189442,
+      "r2_max": 0.5878680921189442,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.6303942427494343,
+      "factor_max": 2.0,
+      "clipped_pct": 0.7146783947223749,
+      "fallbacks": 0,
+      "kkt_max": 1.2789769243681803e-13
+    },
+    {
+      "model": "Copernicus90_broadband",
+      "fold": 3,
+      "ntrain": 12267,
+      "ntest": 3192,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.10909232181241481,
+      "r2_median": 0.5771304823779999,
+      "r2_max": 0.5771304823779999,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.6293065986017883,
+      "factor_max": 2.0,
+      "clipped_pct": 1.2844611528822054,
+      "fallbacks": 0,
+      "kkt_max": 9.947598300641403e-14
+    },
+    {
+      "model": "Copernicus90_broadband",
+      "fold": 4,
+      "ntrain": 12058,
+      "ntest": 3381,
+      "valid_bands": 1,
+      "total_regressions": 1,
+      "usable_C_median": 0.14108610042006295,
+      "r2_median": 0.5600407255323939,
+      "r2_max": 0.5600407255323939,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.6364447309785495,
+      "factor_max": 2.0,
+      "clipped_pct": 0.05915409642117716,
+      "fallbacks": 0,
+      "kkt_max": 1.1368683772161603e-13
+    },
+    {
+      "model": "Copernicus90_bandwise",
+      "fold": 0,
+      "ntrain": 12333,
+      "ntest": 3143,
+      "valid_bands": 244,
+      "total_regressions": 248,
+      "usable_C_median": 0.13330890162211603,
+      "r2_median": 0.4709168401037298,
+      "r2_max": 0.6000009462507999,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5871803570900247,
+      "factor_max": 2.0,
+      "clipped_pct": 1.0830519433867376,
+      "fallbacks": 0,
+      "kkt_max": 7.105427357601002e-14
+    },
+    {
+      "model": "Copernicus90_bandwise",
+      "fold": 1,
+      "ntrain": 11706,
+      "ntest": 3575,
+      "valid_bands": 243,
+      "total_regressions": 248,
+      "usable_C_median": 0.10693622365032321,
+      "r2_median": 0.4935236098430249,
+      "r2_max": 0.5976606111988111,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5836769689151041,
+      "factor_max": 2.0,
+      "clipped_pct": 1.7094518384840964,
+      "fallbacks": 0,
+      "kkt_max": 7.815970093361102e-14
+    },
+    {
+      "model": "Copernicus90_bandwise",
+      "fold": 2,
+      "ntrain": 11689,
+      "ntest": 3638,
+      "valid_bands": 242,
+      "total_regressions": 248,
+      "usable_C_median": 0.10216825157919508,
+      "r2_median": 0.5242047615799172,
+      "r2_max": 0.6369923293814566,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5903523620978858,
+      "factor_max": 2.0,
+      "clipped_pct": 1.3321525474826652,
+      "fallbacks": 0,
+      "kkt_max": 1.2789769243681803e-13
+    },
+    {
+      "model": "Copernicus90_bandwise",
+      "fold": 3,
+      "ntrain": 12267,
+      "ntest": 3192,
+      "valid_bands": 243,
+      "total_regressions": 248,
+      "usable_C_median": 0.0898279096586267,
+      "r2_median": 0.5104288304605528,
+      "r2_max": 0.6167257654079663,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.588340571351677,
+      "factor_max": 2.0,
+      "clipped_pct": 2.256270717115369,
+      "fallbacks": 0,
+      "kkt_max": 8.526512829121202e-14
+    },
+    {
+      "model": "Copernicus90_bandwise",
+      "fold": 4,
+      "ntrain": 12058,
+      "ntest": 3381,
+      "valid_bands": 245,
+      "total_regressions": 248,
+      "usable_C_median": 0.13775205537965288,
+      "r2_median": 0.4938983169197949,
+      "r2_max": 0.6128470228653521,
+      "positive_slope_pct": 100.0,
+      "factor_min": 0.5896715729180785,
+      "factor_max": 2.0,
+      "clipped_pct": 1.2343647136273865,
+      "fallbacks": 0,
+      "kkt_max": 9.947598300641403e-14
+    }
+  ],
+  "common_unique": 15737,
+  "metrics": [
+    {
+      "model": "Raw_A33",
+      "n_eligible": 18712,
+      "modified": 0,
+      "coverage_all": 0.899903805044891,
+      "coverage_eligible": 0.899903805044891,
+      "mean_rmse_common": 0.011567651137805812,
+      "median_sam_common": 3.3254213704984537,
+      "rmse_mean_eligible": 0.011088275190195892,
+      "raw_rmse_mean_eligible": 0.011088275190195892,
+      "rawspace_rmse_win_common": 0.0,
+      "median_normalized_group_TV_common": 0.0,
+      "p95_normalized_group_TV_common": 0.0,
+      "mean_shade_change_pp_common": 0.0
+    },
+    {
+      "model": "Mapzen30_broadband",
+      "n_eligible": 16641,
+      "modified": 16641,
+      "coverage_all": 0.9179136383069688,
+      "coverage_eligible": 0.980469923682471,
+      "mean_rmse_common": 0.011558665020861425,
+      "median_sam_common": 3.324923997145002,
+      "rmse_mean_eligible": 0.011725930180573113,
+      "raw_rmse_mean_eligible": 0.011734232864245558,
+      "rawspace_rmse_win_common": 0.03571201626739531,
+      "median_normalized_group_TV_common": 3.608224830031759e-16,
+      "p95_normalized_group_TV_common": 1.7222334669497665e-15,
+      "mean_shade_change_pp_common": 2.2407586642693924,
+      "rho_inc_corrected_mean_reflectance": 0.11052437553079245,
+      "median_modified_factor": 0.9541193804987586
+    },
+    {
+      "model": "Mapzen30_bandwise",
+      "n_eligible": 16641,
+      "modified": 16641,
+      "coverage_all": 0.9183411714407866,
+      "coverage_eligible": 0.9809506640225948,
+      "mean_rmse_common": 0.011719249517603766,
+      "median_sam_common": 3.4046558364246358,
+      "rmse_mean_eligible": 0.011892576728781204,
+      "raw_rmse_mean_eligible": 0.011734232864245558,
+      "rawspace_rmse_win_common": 0.45745694859248903,
+      "median_normalized_group_TV_common": 0.016673508455273073,
+      "p95_normalized_group_TV_common": 0.12803181995325325,
+      "mean_shade_change_pp_common": 2.300000673174238,
+      "rho_inc_corrected_mean_reflectance": null,
+      "median_modified_factor": 0.954556372209934
+    },
+    {
+      "model": "Copernicus90_broadband",
+      "n_eligible": 16929,
+      "modified": 16887,
+      "coverage_all": 0.9192496793501497,
+      "coverage_eligible": 0.9819835784748066,
+      "mean_rmse_common": 0.01155591422572973,
+      "median_sam_common": 3.3233794293672947,
+      "rmse_mean_eligible": 0.0116630035438068,
+      "raw_rmse_mean_eligible": 0.011672269165974069,
+      "rawspace_rmse_win_common": 0.03545783821567008,
+      "median_normalized_group_TV_common": 3.608224830031759e-16,
+      "p95_normalized_group_TV_common": 1.5459855617905191e-15,
+      "mean_shade_change_pp_common": 2.296128913439822,
+      "rho_inc_corrected_mean_reflectance": 0.09935226477732484,
+      "median_modified_factor": 0.9657104285052829
+    },
+    {
+      "model": "Copernicus90_bandwise",
+      "n_eligible": 16929,
+      "modified": 16887,
+      "coverage_all": 0.9192496793501497,
+      "coverage_eligible": 0.9819835784748066,
+      "mean_rmse_common": 0.01160686803241535,
+      "median_sam_common": 3.393497277969913,
+      "rmse_mean_eligible": 0.011776156118169828,
+      "raw_rmse_mean_eligible": 0.011672269165974069,
+      "rawspace_rmse_win_common": 0.47181800851496475,
+      "median_normalized_group_TV_common": 0.019329285270247375,
+      "p95_normalized_group_TV_common": 0.10909420150463654,
+      "mean_shade_change_pp_common": 2.328058044596302,
+      "rho_inc_corrected_mean_reflectance": null,
+      "median_modified_factor": 0.9661737188865078
+    }
+  ],
+  "l2b_auc_common": [
+    {
+      "group": "Kaolinite",
+      "positive": 1740,
+      "negative": 9900,
+      "Raw_A33": 0.8259008765819111,
+      "Mapzen30_broadband": 0.8248770753512135,
+      "Mapzen30_bandwise": 0.8206527922907233,
+      "Copernicus90_broadband": 0.8254092940903286,
+      "Copernicus90_bandwise": 0.8231816440264715
+    },
+    {
+      "group": "Muscovite_Illite",
+      "positive": 4273,
+      "negative": 7353,
+      "Raw_A33": 0.8998631385627127,
+      "Mapzen30_broadband": 0.8998001519381245,
+      "Mapzen30_bandwise": 0.8973375308714825,
+      "Copernicus90_broadband": 0.9010897386258777,
+      "Copernicus90_bandwise": 0.8985190950206541
+    },
+    {
+      "group": "Chlorite",
+      "positive": 30,
+      "negative": 11610,
+      "Raw_A33": 0.6457550961814529,
+      "Mapzen30_broadband": 0.6488156761412576,
+      "Mapzen30_bandwise": 0.6395578524260694,
+      "Copernicus90_broadband": 0.6455770887166237,
+      "Copernicus90_bandwise": 0.6335328739592305
+    },
+    {
+      "group": "Calcite",
+      "positive": 3458,
+      "negative": 8182,
+      "Raw_A33": 0.49340705641282007,
+      "Mapzen30_broadband": 0.4935278621595826,
+      "Mapzen30_bandwise": 0.4896330608500455,
+      "Copernicus90_broadband": 0.49358941371253373,
+      "Copernicus90_bandwise": 0.49036734984708075
+    },
+    {
+      "group": "Iron_Oxides",
+      "positive": 3912,
+      "negative": 1183,
+      "Raw_A33": 0.6383821071173597,
+      "Mapzen30_broadband": 0.636571349053652,
+      "Mapzen30_bandwise": 0.6294110757890843,
+      "Copernicus90_broadband": 0.6367009976023662,
+      "Copernicus90_bandwise": 0.6253068348986235
+    }
+  ],
+  "postcheck": {
+    "block_size_native": 16,
+    "replicates": 500,
+    "common_grid_count": 21808,
+    "common_blocks": 248,
+    "rows": [
+      {
+        "model": "Mapzen30_broadband",
+        "rho_reflectance_raw_same_support": 0.7427132863959666,
+        "rho_reflectance_corrected_same_support": 0.11052437553079245,
+        "spectral_shape_shift_deg_p50_p95": [
+          0.0,
+          1.2074182697257333e-06
+        ],
+        "group_TV_gt_0.05_pct": 1.919044290525513,
+        "group_TV_gt_0.10_pct": 0.7434708012963082,
+        "rmse_delta_blockboot_2p5_50_97p5": [
+          -1.9318260141369235e-05,
+          -8.846440635968034e-06,
+          6.594171305059244e-07
+        ],
+        "auc_delta_blockboot": {
+          "Kaolinite": [
+            [
+              -0.002976973843785896,
+              -0.0009189858188564659,
+              0.0005324157496408381
+            ],
+            500
+          ],
+          "Muscovite_Illite": [
+            [
+              -0.002781591963385141,
+              -7.327892028408112e-05,
+              0.003043766200720144
+            ],
+            500
+          ],
+          "Chlorite": [
+            [
+              -0.009249904533327904,
+              0.002954039489614868,
+              0.011142429399228715
+            ],
+            500
+          ],
+          "Calcite": [
+            [
+              -0.0003227874728603225,
+              6.535251770473094e-05,
+              0.0005236706685430273
+            ],
+            500
+          ],
+          "Iron_Oxides": [
+            [
+              -0.003699037817307105,
+              -0.0017478719443589363,
+              -0.00045526470510828695
+            ],
+            500
+          ]
+        }
+      },
+      {
+        "model": "Mapzen30_bandwise",
+        "rho_reflectance_raw_same_support": 0.7427132863959666,
+        "rho_reflectance_corrected_same_support": 0.11347203879630943,
+        "spectral_shape_shift_deg_p50_p95": [
+          0.9916742801340634,
+          2.9251873040178604
+        ],
+        "group_TV_gt_0.05_pct": 17.97674270826714,
+        "group_TV_gt_0.10_pct": 7.161466607358455,
+        "rmse_delta_blockboot_2p5_50_97p5": [
+          7.965057060471484e-05,
+          0.00015040262198869777,
+          0.00024280009658842817
+        ],
+        "auc_delta_blockboot": {
+          "Kaolinite": [
+            [
+              -0.010167832099261958,
+              -0.0049318034468635585,
+              -0.0010326459268284111
+            ],
+            500
+          ],
+          "Muscovite_Illite": [
+            [
+              -0.006648111524648295,
+              -0.002360785320578318,
+              0.002480488118094117
+            ],
+            500
+          ],
+          "Chlorite": [
+            [
+              -0.04244939371784612,
+              -0.00830100200388767,
+              0.05503122654990528
+            ],
+            500
+          ],
+          "Calcite": [
+            [
+              -0.006571107351993783,
+              -0.0036486761426957615,
+              -0.0010304570167735292
+            ],
+            500
+          ],
+          "Iron_Oxides": [
+            [
+              -0.015019287290367377,
+              -0.008951291977725206,
+              -0.003469481758123301
+            ],
+            500
+          ]
+        }
+      },
+      {
+        "model": "Copernicus90_broadband",
+        "rho_reflectance_raw_same_support": 0.7635157859043884,
+        "rho_reflectance_corrected_same_support": 0.09935226477732484,
+        "spectral_shape_shift_deg_p50_p95": [
+          0.0,
+          1.2074182697257333e-06
+        ],
+        "group_TV_gt_0.05_pct": 1.614030628455233,
+        "group_TV_gt_0.10_pct": 0.5464828112092521,
+        "rmse_delta_blockboot_2p5_50_97p5": [
+          -2.1915375734125775e-05,
+          -1.1685971614977816e-05,
+          -3.6637676443811546e-06
+        ],
+        "auc_delta_blockboot": {
+          "Kaolinite": [
+            [
+              -0.002617366390409592,
+              -0.00041114640511741296,
+              0.0010917794522329672
+            ],
+            500
+          ],
+          "Muscovite_Illite": [
+            [
+              -0.0013911512048068117,
+              0.0012041754065195143,
+              0.004335095022081714
+            ],
+            500
+          ],
+          "Chlorite": [
+            [
+              -0.009602605882782314,
+              0.000248842615275191,
+              0.00479164873043937
+            ],
+            500
+          ],
+          "Calcite": [
+            [
+              -5.658352158433022e-07,
+              0.00016474480034581185,
+              0.0004375542301011503
+            ],
+            500
+          ],
+          "Iron_Oxides": [
+            [
+              -0.0035914745616340725,
+              -0.001672165206612397,
+              -0.00011546231767484985
+            ],
+            500
+          ]
+        }
+      },
+      {
+        "model": "Copernicus90_bandwise",
+        "rho_reflectance_raw_same_support": 0.7635157859043884,
+        "rho_reflectance_corrected_same_support": 0.10307867727473911,
+        "spectral_shape_shift_deg_p50_p95": [
+          0.9167536468735357,
+          2.7100215509555063
+        ],
+        "group_TV_gt_0.05_pct": 18.237275211285507,
+        "group_TV_gt_0.10_pct": 5.776196225455932,
+        "rmse_delta_blockboot_2p5_50_97p5": [
+          -1.6612323855056843e-05,
+          3.7970627411936895e-05,
+          0.0001013138924296831
+        ],
+        "auc_delta_blockboot": {
+          "Kaolinite": [
+            [
+              -0.0061126566956753395,
+              -0.0025668897670259594,
+              0.0006056733434430324
+            ],
+            500
+          ],
+          "Muscovite_Illite": [
+            [
+              -0.005294611518839365,
+              -0.001287532093827315,
+              0.003678696111701621
+            ],
+            500
+          ],
+          "Chlorite": [
+            [
+              -0.04019922297322353,
+              -0.013698389329326932,
+              0.048091867874947035
+            ],
+            500
+          ],
+          "Calcite": [
+            [
+              -0.005067346642433796,
+              -0.0029385464609587575,
+              -0.0013964250140838187
+            ],
+            500
+          ],
+          "Iron_Oxides": [
+            [
+              -0.019050740047009487,
+              -0.013295451740403641,
+              -0.007752502649241875
+            ],
+            500
+          ]
+        }
+      }
+    ]
+  }
+}
