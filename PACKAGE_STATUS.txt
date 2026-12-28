@@ -1,4 +1,5 @@
-GitHub: PRIVATE_CANDIDATE_REVIEW_REQUIRED
+GitHub: R41 RELEASE CANDIDATE - AUTHORS APPROVED CODE AND AGGREGATE SUMMARY SHARING
 Python source: 31 / 31 static syntax and archived-source SHA256 checks passed
-Numerical summaries: 5 / 5 unchanged and hash verified
-Public release not approved; full end-to-end reproduction not established. No scientific rerun.
+Aggregate numerical summaries: 5 / 5 unchanged and hash verified
+Code license: MIT; five author-generated JSON summaries: CC BY 4.0
+Full end-to-end reproduction not established. No scientific rerun. No actual release DOI or public repository status asserted here. Processed data deposit pending.
