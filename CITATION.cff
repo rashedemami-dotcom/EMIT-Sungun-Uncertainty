@@ -10,6 +10,6 @@ authors:
   - family-names: "Modirzadeh"
     given-names: "Reyhaneh"
     affiliation: "University of Tabriz, Iran"
-    orcid: "https://orcid.org/0009-0004-1101-8844"
-version: "R41"
+    orcid: "https://orcid.org/0009-0008-5505-1223"
+version: "1.0.1"
 repository-code: "https://github.com/rashedemami-dotcom/EMIT-Sungun-Uncertainty"
