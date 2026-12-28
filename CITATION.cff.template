@@ -1,8 +1,0 @@
-cff-version: 1.2.0
-message: "If you use this work, cite the approved release."
-title: "Beyond Spectral Reconstruction: Uncertainty and Identifiability of Subpixel Mineral Abundance Estimates from EMIT Data over Sungun"
-authors:
-  - family-names: "REPLACE_WITH_APPROVED_AUTHOR_SURNAME"
-    given-names: "REPLACE_WITH_APPROVED_AUTHOR_GIVEN_NAMES"
-version: "R41"
-# Add actual repository URL/DOI and verified author list; then rename to CITATION.cff.
